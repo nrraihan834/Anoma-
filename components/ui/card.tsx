@@ -1,0 +1,1 @@
+export function Card(p:any){return <div {...p}/>}; export function CardHeader(p:any){return <div {...p}/>}; export function CardTitle(p:any){return <h3 {...p}/>}; export function CardContent(p:any){return <div {...p}/>};

@@ -1,0 +1,1 @@
+export function Select(p:any){return <select {...p}/>}; export function SelectTrigger(p:any){return <div {...p}/>}; export function SelectValue(){return null}; export function SelectContent(p:any){return <>{p.children}</>}; export function SelectItem(p:any){return <option value={p.value}>{p.children}</option>};
